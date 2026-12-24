@@ -1,5 +1,8 @@
 # Педагогика
 
-Mini App style page with speech therapy materials for specialists and parents. The interface uses the visual language of the supplied references: burgundy splash screen, white outlined flowers, bold sans serif typography, rounded cards and bottom navigation.
+Готовая текущая версия Mini App с материалами по логопедии для специалистов и родителей.
 
-Published with GitHub Pages from `gh-pages`.
+- Приложение: https://leki57339-coder.github.io/pedagogika/
+- Поддержка: https://t.me/pedagogikasupport_bot
+
+Опубликовано бесплатно через GitHub Pages из ветки `gh-pages`.
