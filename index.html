@@ -3,116 +3,85 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Педагогика — материалы, курсы и идеи для педагогов и логопедов.">
-  <title>Педагогика — материалы для педагогов</title>
+  <meta name="description" content="Педагогика — материалы по логопедии для специалистов и родителей.">
+  <title>Педагогика — логопедия для специалистов и родителей</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="page-shell">
-    <header class="topbar">
-      <a class="brand" href="#home" aria-label="Педагогика — на главную">
-        <span class="brand-mark">П</span>
-        <span>Педагогика</span>
-      </a>
-      <nav class="desktop-nav" aria-label="Основная навигация">
-        <a class="nav-link active" href="#home">Главная</a>
-        <a class="nav-link" href="#library">Библиотека</a>
-        <a class="nav-link" href="#courses">Курсы</a>
-        <a class="nav-link" href="#profile">Профиль</a>
-      </nav>
-      <button class="profile-button" type="button" data-toast="Профиль откроется после входа" aria-label="Открыть профиль">А</button>
-    </header>
+  <div class="app-shell">
+    <div class="telegram-bar">
+      <button class="close-button" type="button" data-toast="Это демонстрация Mini App">× <span>Закрыть</span></button>
+      <div class="bar-actions"><button type="button" aria-label="Свернуть">⌄</button><button type="button" aria-label="Меню">•••</button></div>
+    </div>
 
-    <main id="home">
-      <section class="hero section-wrap">
-        <div class="hero-copy">
-          <p class="eyebrow">закрытое пространство для педагогов</p>
-          <h1>Идеи, материалы<br>и поддержка <em>рядом</em></h1>
-          <p class="hero-text">Собирайте полезные материалы для занятий, открывайте новые курсы и сохраняйте то, к чему хочется вернуться.</p>
-          <div class="hero-actions">
-            <a class="button button-dark" href="#library">Открыть библиотеку <span>→</span></a>
-            <button class="text-button" type="button" data-toast="Добро пожаловать в Педагогику">Как это работает <span>↗</span></button>
-          </div>
+    <main>
+      <section class="splash-screen" id="home">
+        <span class="flower flower-one">✿</span><span class="flower flower-two">✿</span><span class="flower flower-three">✿</span><span class="flower flower-four">✿</span>
+        <div class="splash-copy"><span class="splash-overline">для логопедов и родителей</span><h1>ПЕДАГОГИКА</h1><span class="splash-subtitle">МАТЕРИАЛЫ ПО ЛОГОПЕДИИ</span><span class="splash-author">BY ТАТЬЯНА</span></div>
+        <div class="loading-line"><span></span></div>
+      </section>
+
+      <section class="home-screen screen-section" aria-label="Главная">
+        <div class="mini-profile"><span class="mini-logo">П</span><div><strong>ПЕДАГОГИКА</strong><small>13 228 участников</small></div><button class="profile-dot" type="button" aria-label="Профиль">Л</button></div>
+        <div class="section-heading"><span class="section-kicker">для занятий и дома</span><h2>Речь растёт<br><span>через игру</span></h2></div>
+        <article class="main-card speech-card">
+          <div class="card-decor circle-a"></div><div class="card-decor circle-b"></div><div class="speech-illustration"><span>А</span><i>Р</i></div>
+          <div class="main-card-text"><small>Новая подборка</small><h3>Игры для<br>запуска речи</h3><button class="white-button" type="button" data-toast="Подборка откроется в библиотеке">Подробнее →</button></div>
+        </article>
+        <div class="audience-switch" role="tablist" aria-label="Материалы для кого">
+          <button class="audience-tab active" type="button" data-audience="parents" role="tab" aria-selected="true">Родителям</button>
+          <button class="audience-tab" type="button" data-audience="specialists" role="tab" aria-selected="false">Логопедам</button>
         </div>
-        <div class="hero-card">
-          <div class="hero-image-wrap">
-            <img src="assets/teacher-room.jpg" alt="Экран Тайной учительской">
-            <span class="image-label">тайная учительская</span>
-          </div>
-          <div class="hero-card-footer">
-            <div><span class="status-dot"></span> Новое пространство</div>
-            <span class="hero-arrow">↗</span>
-          </div>
+        <div class="feature-row" id="audience-content">
+          <button class="round-feature" type="button" data-toast="Открываем советы для родителей"><span class="round-icon icon-heart">♡</span><small>поддержка<br>дома</small></button>
+          <button class="round-feature" type="button" data-toast="Открываем игры для речи"><span class="round-icon icon-speech">АБ</span><small>игры<br>для речи</small></button>
+          <button class="round-feature" type="button" data-toast="Открываем ответы специалиста"><span class="round-icon icon-help">?</span><small>вопросы<br>логопеду</small></button>
+          <button class="round-feature" type="button" data-toast="Раздел скоро появится"><span class="round-icon icon-book">▤</span><small>памятки<br>и чек-листы</small></button>
+        </div>
+        <div class="section-title-row"><h2>Подборка дня</h2><a href="#library">Все материалы →</a></div>
+        <div class="small-cards">
+          <article class="small-card card-lips"><span class="small-label">артикуляция</span><div class="lips-illustration">◡</div><strong>Гимнастика<br>для губ</strong></article>
+          <article class="small-card card-sounds"><span class="small-label">звук Р</span><div class="sound-illustration">Р</div><strong>Ставим звук<br>весело</strong></article>
         </div>
       </section>
 
-      <section class="quick-section section-wrap" aria-label="Разделы">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">всё под рукой</p>
-            <h2>С чего начнём?</h2>
-          </div>
-          <span class="section-count">04 раздела</span>
+      <section class="library-screen screen-section" id="library" aria-label="Библиотека">
+        <div class="mini-profile compact"><span class="mini-logo">П</span><div><strong>ПЕДАГОГИКА</strong><small>Библиотека материалов</small></div><button class="profile-dot" type="button" aria-label="Профиль">Л</button></div>
+        <div class="search-box"><span>⌕</span><input type="search" placeholder="Поиск по материалам" aria-label="Поиск по материалам"></div>
+        <div class="section-title-row library-title"><h2>Библиотека <span>ПЕДАГОГИКА</span></h2><button type="button" data-toast="Избранное пока пусто">♡</button></div>
+        <div class="category-scroll" role="tablist" aria-label="Категории">
+          <button class="category-tab selected" type="button" data-category="all">Все</button><button class="category-tab" type="button" data-category="parents">Родителям</button><button class="category-tab" type="button" data-category="specialists">Логопедам</button><button class="category-tab" type="button" data-category="games">Игры</button>
         </div>
-        <div class="quick-grid">
-          <a class="quick-card quick-card-dark" href="#library">
-            <span class="card-number">01</span><span class="card-icon">✦</span>
-            <strong>Библиотека</strong><small>карточки и конспекты</small><span class="card-arrow">↗</span>
-          </a>
-          <a class="quick-card quick-card-sand" href="#courses">
-            <span class="card-number">02</span><span class="card-icon">◌</span>
-            <strong>Курсы</strong><small>учиться в своём темпе</small><span class="card-arrow">↗</span>
-          </a>
-          <a class="quick-card quick-card-pale" href="#favorites">
-            <span class="card-number">03</span><span class="card-icon">♡</span>
-            <strong>Избранное</strong><small>сохранённые находки</small><span class="card-arrow">↗</span>
-          </a>
-          <a class="quick-card quick-card-red" href="#community">
-            <span class="card-number">04</span><span class="card-icon">↗</span>
-            <strong>Сообщество</strong><small>обмен опытом</small><span class="card-arrow">↗</span>
-          </a>
+        <div class="library-grid">
+          <article class="library-card library-card-red" data-category="parents"><span class="lock">♧</span><span class="small-label">родителям</span><strong>Первые<br>слова</strong><small>памятка · 5 мин.</small></article>
+          <article class="library-card library-card-blue" data-category="games"><span class="lock">✦</span><span class="small-label">игры</span><strong>Слушаем<br>и находим</strong><small>карточки · 12 шт.</small></article>
+          <article class="library-card library-card-yellow" data-category="specialists"><span class="lock">✎</span><span class="small-label">логопедам</span><strong>План<br>занятия</strong><small>конспект · 10 мин.</small></article>
+          <article class="library-card library-card-lilac" data-category="parents"><span class="lock">♡</span><span class="small-label">родителям</span><strong>Домашняя<br>практика</strong><small>чек-лист · 1 лист</small></article>
         </div>
       </section>
 
-      <section class="library-section section-wrap" id="library">
-        <div class="section-heading heading-with-link">
-          <div><p class="eyebrow">подборка недели</p><h2>Полезные материалы</h2></div>
-          <a class="underlined-link" href="#all-materials">Смотреть всё <span>→</span></a>
-        </div>
-        <div class="category-tabs" role="tablist" aria-label="Категории материалов">
-          <button class="category-tab selected" type="button" role="tab" aria-selected="true" data-category="Все">Все</button>
-          <button class="category-tab" type="button" role="tab" aria-selected="false" data-category="Логопедия">Логопедия</button>
-          <button class="category-tab" type="button" role="tab" aria-selected="false" data-category="Занятия">Занятия</button>
-          <button class="category-tab" type="button" role="tab" aria-selected="false" data-category="Вдохновение">Вдохновение</button>
-        </div>
-        <div class="material-grid" id="material-grid">
-          <article class="material-card material-featured" data-category="Логопедия">
-            <div class="material-visual visual-burgundy"><span class="visual-kicker">для занятия</span><strong>Звуки<br>вокруг нас</strong><span class="visual-doodle">◡</span></div>
-            <div class="material-info"><div><span class="material-type">карточки · 12 шт.</span><h3>Автоматизация звука Р</h3></div><button class="save-button" type="button" aria-label="Сохранить в избранное">♡</button></div>
-          </article>
-          <article class="material-card" data-category="Занятия">
-            <div class="material-visual visual-blue"><span class="visual-kicker">готовый план</span><strong>Играем<br>и учимся</strong><span class="visual-doodle">✳</span></div>
-            <div class="material-info"><div><span class="material-type">конспект · 7 мин.</span><h3>Занятие без подготовки</h3></div><button class="save-button" type="button" aria-label="Сохранить в избранное">♡</button></div>
-          </article>
-          <article class="material-card" data-category="Вдохновение">
-            <div class="material-visual visual-yellow"><span class="visual-kicker">идея недели</span><strong>Маленькие<br>шаги</strong><span class="visual-doodle">↗</span></div>
-            <div class="material-info"><div><span class="material-type">заметка · 4 мин.</span><h3>Как поддержать ребёнка</h3></div><button class="save-button" type="button" aria-label="Сохранить в избранное">♡</button></div>
-          </article>
-        </div>
+      <section class="courses-screen screen-section" id="courses" aria-label="Курсы">
+        <div class="mini-profile compact"><span class="mini-logo">П</span><div><strong>ПЕДАГОГИКА</strong><small>Курсы для специалистов</small></div><button class="profile-dot" type="button" aria-label="Профиль">Л</button></div>
+        <div class="course-search search-box"><span>⌕</span><input type="search" placeholder="Поиск по курсам" aria-label="Поиск по курсам"></div>
+        <h2 class="course-heading">Курсы</h2>
+        <article class="course-feature"><div class="course-art"><span>Р</span><i>А</i><b>Л</b></div><div class="course-feature-copy"><span class="small-label">практический курс</span><h3>Запуск речи<br>у малыша</h3><small>6 занятий · для родителей</small></div></article>
+        <h2 class="course-heading mini-heading">Мини-курсы</h2>
+        <div class="mini-courses"><article class="mini-course course-one"><span class="lock">♧</span><strong>Артикуляционная<br>гимнастика</strong></article><article class="mini-course course-two"><span class="lock">♧</span><strong>Понимаем<br>ребёнка</strong></article><article class="mini-course course-three"><span class="lock">♧</span><strong>Звук Р<br>по шагам</strong></article></div>
       </section>
 
-      <section class="course-section section-wrap" id="courses">
-        <div class="course-image"><img src="assets/mockup.jpg" alt="Пример интерфейса Педагогики"><span class="course-sticker">новый<br>курс</span></div>
-        <div class="course-copy"><p class="eyebrow">учиться вместе</p><h2>Курсы, которые<br>остаются с вами</h2><p>Небольшие практические курсы с понятными шагами, материалами для скачивания и поддержкой коллег.</p><ul class="course-list"><li><span>01</span> Короткие уроки без лишней теории</li><li><span>02</span> Материалы для работы сразу после занятия</li><li><span>03</span> Доступ с телефона в любое время</li></ul><a class="button button-red" href="#course-list">Смотреть курсы <span>→</span></a></div>
-      </section>
-
-      <section class="invite-section section-wrap" id="community">
-        <div><p class="eyebrow">своё место для идей</p><h2>Тайная учительская</h2><p>Сохраняйте находки, обсуждайте занятия и находите людей, которые понимают вашу работу.</p></div>
-        <button class="button button-light" type="button" data-toast="Раздел сообщества скоро откроется">Присоединиться <span>→</span></button>
+      <section class="profile-screen screen-section" id="profile" aria-label="Профиль">
+        <div class="profile-header"><div class="avatar-large">Л</div><div><h2>Мой профиль</h2><p>Логопед · родитель</p></div></div>
+        <div class="profile-actions"><button type="button" data-toast="Функция входа появится позже">Войти по Telegram <span>✓</span></button><button type="button" data-toast="Избранное пока пусто">Избранное <span>♡</span></button><button type="button" data-toast="Раздел помощи скоро откроется">Помощь и поддержка <span>→</span></button></div>
+        <div class="profile-note"><span>✦</span><div><strong>Сохраняйте полезное</strong><p>Отмечайте материалы, чтобы вернуться к ним перед занятием или дома.</p></div></div>
       </section>
     </main>
 
-    <footer class="footer section-wrap" id="profile"><div class="footer-brand"><span class="brand-mark">П</span><span>Педагогика</span></div><p>Материалы для тех, кто каждый день помогает расти.</p><span class="footer-note">© 2026</span></footer>
+    <nav class="bottom-nav" aria-label="Навигация приложения">
+      <a href="#home" class="bottom-link active"><span>♡</span><small>Избранное</small></a><a href="#library" class="bottom-link"><span>▦</span><small>Библиотека</small></a><a href="#home" class="bottom-link home-link"><span>⌂</span><small>Главная</small></a><a href="#courses" class="bottom-link"><span>▥</span><small>Курсы</small></a><a href="#profile" class="bottom-link"><span>●</span><small>Профиль</small></a>
+    </nav>
   </div>
   <div class="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>

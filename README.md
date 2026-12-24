@@ -1,5 +1,5 @@
 # Педагогика
 
-Адаптивная статическая страница для Mini App с материалами, курсами и разделом «Тайная учительская».
+Mini App style page with speech therapy materials for specialists and parents. The interface uses the visual language of the supplied references: burgundy splash screen, white outlined flowers, bold sans serif typography, rounded cards and bottom navigation.
 
-Страница публикуется через GitHub Pages из ветки `gh-pages`.
+Published with GitHub Pages from `gh-pages`.
