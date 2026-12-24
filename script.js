@@ -1,5 +1,40 @@
 const toast = document.querySelector('.toast');
+const loadingScreen = document.querySelector('#loading-screen');
+const loadingProgress = document.querySelector('#loading-progress');
+const progressBar = document.querySelector('.loading-line');
 let toastTimer;
+
+async function bootApp() {
+  const imageTasks = [...document.images].map((image) => {
+    if (image.complete) return Promise.resolve();
+    return new Promise((resolve) => {
+      image.addEventListener('load', resolve, { once: true });
+      image.addEventListener('error', resolve, { once: true });
+    });
+  });
+  const fontTask = document.fonts?.ready || Promise.resolve();
+  const domTask = document.readyState === 'complete'
+    ? Promise.resolve()
+    : new Promise((resolve) => window.addEventListener('load', resolve, { once: true }));
+  const tasks = [domTask, fontTask, ...imageTasks];
+  let finished = 0;
+  const updateProgress = () => {
+    finished += 1;
+    const value = Math.min(100, Math.round(8 + (finished / tasks.length) * 92));
+    loadingProgress.style.width = `${value}%`;
+    progressBar.setAttribute('aria-valuenow', String(value));
+  };
+  tasks.forEach((task) => task.then(updateProgress));
+  await Promise.all(tasks);
+  loadingProgress.style.width = '100%';
+  progressBar.setAttribute('aria-valuenow', '100');
+  await new Promise((resolve) => setTimeout(resolve, 280));
+  document.body.classList.remove('is-loading');
+  document.body.classList.add('is-loaded');
+  loadingScreen.setAttribute('aria-hidden', 'true');
+}
+
+bootApp();
 function showToast(message) {
   toast.textContent = message;
   toast.classList.add('show');

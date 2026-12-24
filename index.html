@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="is-loading">
   <div class="app-shell">
     <div class="telegram-bar">
       <button class="close-button" type="button" data-toast="Это демонстрация Mini App">× <span>Закрыть</span></button>
@@ -18,10 +18,10 @@
     </div>
 
     <main>
-      <section class="splash-screen" id="home">
+      <section class="splash-screen" id="loading-screen" aria-label="Загрузка Педагогики">
         <span class="flower flower-one">✿</span><span class="flower flower-two">✿</span><span class="flower flower-three">✿</span><span class="flower flower-four">✿</span>
         <div class="splash-copy"><span class="splash-overline">для логопедов и родителей</span><h1>ПЕДАГОГИКА</h1><span class="splash-subtitle">МАТЕРИАЛЫ ПО ЛОГОПЕДИИ</span><span class="splash-author">BY ТАТЬЯНА</span></div>
-        <div class="loading-line"><span></span></div>
+        <div class="loading-wrap"><div class="loading-line" role="progressbar" aria-label="Загрузка приложения" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="loading-progress"></span></div><span class="loading-caption">загружаем...</span></div>
       </section>
 
       <section class="home-screen screen-section" aria-label="Главная">
