@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Педагогика — материалы, курсы и идеи для педагогов и логопедов.">
+  <title>Педагогика — материалы для педагогов</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Педагогика — на главную">
+        <span class="brand-mark">П</span>
+        <span>Педагогика</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Основная навигация">
+        <a class="nav-link active" href="#home">Главная</a>
+        <a class="nav-link" href="#library">Библиотека</a>
+        <a class="nav-link" href="#courses">Курсы</a>
+        <a class="nav-link" href="#profile">Профиль</a>
+      </nav>
+      <button class="profile-button" type="button" data-toast="Профиль откроется после входа" aria-label="Открыть профиль">А</button>
+    </header>
+
+    <main id="home">
+      <section class="hero section-wrap">
+        <div class="hero-copy">
+          <p class="eyebrow">закрытое пространство для педагогов</p>
+          <h1>Идеи, материалы<br>и поддержка <em>рядом</em></h1>
+          <p class="hero-text">Собирайте полезные материалы для занятий, открывайте новые курсы и сохраняйте то, к чему хочется вернуться.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#library">Открыть библиотеку <span>→</span></a>
+            <button class="text-button" type="button" data-toast="Добро пожаловать в Педагогику">Как это работает <span>↗</span></button>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-image-wrap">
+            <img src="assets/teacher-room.jpg" alt="Экран Тайной учительской">
+            <span class="image-label">тайная учительская</span>
+          </div>
+          <div class="hero-card-footer">
+            <div><span class="status-dot"></span> Новое пространство</div>
+            <span class="hero-arrow">↗</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="quick-section section-wrap" aria-label="Разделы">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">всё под рукой</p>
+            <h2>С чего начнём?</h2>
+          </div>
+          <span class="section-count">04 раздела</span>
+        </div>
+        <div class="quick-grid">
+          <a class="quick-card quick-card-dark" href="#library">
+            <span class="card-number">01</span><span class="card-icon">✦</span>
+            <strong>Библиотека</strong><small>карточки и конспекты</small><span class="card-arrow">↗</span>
+          </a>
+          <a class="quick-card quick-card-sand" href="#courses">
+            <span class="card-number">02</span><span class="card-icon">◌</span>
+            <strong>Курсы</strong><small>учиться в своём темпе</small><span class="card-arrow">↗</span>
+          </a>
+          <a class="quick-card quick-card-pale" href="#favorites">
+            <span class="card-number">03</span><span class="card-icon">♡</span>
+            <strong>Избранное</strong><small>сохранённые находки</small><span class="card-arrow">↗</span>
+          </a>
+          <a class="quick-card quick-card-red" href="#community">
+            <span class="card-number">04</span><span class="card-icon">↗</span>
+            <strong>Сообщество</strong><small>обмен опытом</small><span class="card-arrow">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="library-section section-wrap" id="library">
+        <div class="section-heading heading-with-link">
+          <div><p class="eyebrow">подборка недели</p><h2>Полезные материалы</h2></div>
+          <a class="underlined-link" href="#all-materials">Смотреть всё <span>→</span></a>
+        </div>
+        <div class="category-tabs" role="tablist" aria-label="Категории материалов">
+          <button class="category-tab selected" type="button" role="tab" aria-selected="true" data-category="Все">Все</button>
+          <button class="category-tab" type="button" role="tab" aria-selected="false" data-category="Логопедия">Логопедия</button>
+          <button class="category-tab" type="button" role="tab" aria-selected="false" data-category="Занятия">Занятия</button>
+          <button class="category-tab" type="button" role="tab" aria-selected="false" data-category="Вдохновение">Вдохновение</button>
+        </div>
+        <div class="material-grid" id="material-grid">
+          <article class="material-card material-featured" data-category="Логопедия">
+            <div class="material-visual visual-burgundy"><span class="visual-kicker">для занятия</span><strong>Звуки<br>вокруг нас</strong><span class="visual-doodle">◡</span></div>
+            <div class="material-info"><div><span class="material-type">карточки · 12 шт.</span><h3>Автоматизация звука Р</h3></div><button class="save-button" type="button" aria-label="Сохранить в избранное">♡</button></div>
+          </article>
+          <article class="material-card" data-category="Занятия">
+            <div class="material-visual visual-blue"><span class="visual-kicker">готовый план</span><strong>Играем<br>и учимся</strong><span class="visual-doodle">✳</span></div>
+            <div class="material-info"><div><span class="material-type">конспект · 7 мин.</span><h3>Занятие без подготовки</h3></div><button class="save-button" type="button" aria-label="Сохранить в избранное">♡</button></div>
+          </article>
+          <article class="material-card" data-category="Вдохновение">
+            <div class="material-visual visual-yellow"><span class="visual-kicker">идея недели</span><strong>Маленькие<br>шаги</strong><span class="visual-doodle">↗</span></div>
+            <div class="material-info"><div><span class="material-type">заметка · 4 мин.</span><h3>Как поддержать ребёнка</h3></div><button class="save-button" type="button" aria-label="Сохранить в избранное">♡</button></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="course-section section-wrap" id="courses">
+        <div class="course-image"><img src="assets/mockup.jpg" alt="Пример интерфейса Педагогики"><span class="course-sticker">новый<br>курс</span></div>
+        <div class="course-copy"><p class="eyebrow">учиться вместе</p><h2>Курсы, которые<br>остаются с вами</h2><p>Небольшие практические курсы с понятными шагами, материалами для скачивания и поддержкой коллег.</p><ul class="course-list"><li><span>01</span> Короткие уроки без лишней теории</li><li><span>02</span> Материалы для работы сразу после занятия</li><li><span>03</span> Доступ с телефона в любое время</li></ul><a class="button button-red" href="#course-list">Смотреть курсы <span>→</span></a></div>
+      </section>
+
+      <section class="invite-section section-wrap" id="community">
+        <div><p class="eyebrow">своё место для идей</p><h2>Тайная учительская</h2><p>Сохраняйте находки, обсуждайте занятия и находите людей, которые понимают вашу работу.</p></div>
+        <button class="button button-light" type="button" data-toast="Раздел сообщества скоро откроется">Присоединиться <span>→</span></button>
+      </section>
+    </main>
+
+    <footer class="footer section-wrap" id="profile"><div class="footer-brand"><span class="brand-mark">П</span><span>Педагогика</span></div><p>Материалы для тех, кто каждый день помогает расти.</p><span class="footer-note">© 2026</span></footer>
+  </div>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
