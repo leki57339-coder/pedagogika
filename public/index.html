@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#570819">
+<meta name="description" content="Игры для развития речи, карточки и короткие курсы для логопедов и родителей.">
+<title>Педагогика · Материалы и курсы</title>
+<link rel="icon" href="assets/flower.svg" type="image/svg+xml">
+<link rel="preload" href="assets/montserrat-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=26.12.3">
+<script async id="telegram-sdk" src="https://telegram.org/js/telegram-web-app.js"></script>
+<script defer src="script.js?v=26.12.3"></script>
+</head>
+<body class="is-loading">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21S2 15 2 8a5.5 5.5 0 0 1 10-3 5.5 5.5 0 0 1 10 3c0 7-10 13-10 13Z"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/><path d="M17.5 2v9M13 6.5h9"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="m2 11 10-9 10 9M5 9v12h5v-6h4v6h5V9"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 3 6 3 2 3v16c4 0 7 0 10 3 3-3 6-3 10-3V3c-4 0-7 0-10 3v16"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21a8 7 0 0 1 16 0Z"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m-14 0L19 5"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M3 19V9c0-4 4-6 9-6s9 2 9 8-4 8-9 8c-2 0-4-.4-5-1l-4 3Z"/><path d="M8 9h8m-8 4h5"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M10 3Q10 13 1 13q9 0 9 9 0-9 9-9-9 0-9-10ZM19 2v6m-3-3h6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+</defs></svg>
+<section id="loading-screen" aria-label="Загрузка Педагогики">
+  <img class="flower" src="assets/flower.svg" alt=""><img class="flower" src="assets/flower.svg" alt=""><img class="flower" src="assets/flower.svg" alt=""><img class="flower" src="assets/flower.svg" alt="">
+  <div class="splash-copy"><b>Для педагогов</b><div>ПЕДАГОГИКА</div><strong>Материалы и курсы</strong><b>by Татьяна</b>
+  <div class="loading-line" role="progressbar" aria-label="Загрузка" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"><span id="loading-progress"></span></div>
+  <button id="retry" hidden>Повторить загрузку</button><noscript>Включите JavaScript для работы приложения.</noscript></div>
+</section>
+<div class="shell" id="app-content" inert>
+  <header><a href="#home" class="brand">ПЕДАГОГИКА<small>для логопедов и родителей</small></a><a href="#profile" aria-label="Открыть профиль" class="avatar"><svg><use href="#i-user"/></svg></a></header>
+  <main>
+    <section id="home" class="screen" aria-label="Главная">
+      <article class="hero"><img id="hero-image" src="assets/play.webp" alt="Деревянные игрушки и кубики с буквами на бордовом бархате" width="960" height="1200" fetchpriority="high">
+        <div class="hero-text"><p id="hero-kind">Игра для родителей</p><h1 id="hero-name">Игры для<br>запуска речи</h1><button id="hero-open" class="cta">Начать игру <svg><use href="#i-next"/></svg></button></div>
+      </article>
+      <div class="shortcuts">
+        <button data-filter="parents"><span class="round peach"><svg><use href="#i-heart"/></svg></span>Родителям</button>
+        <button data-filter="specialists"><span class="round blue"><svg><use href="#i-book"/></svg></span>Логопедам</button>
+        <button data-filter="games"><span class="round lemon"><svg><use href="#i-spark"/></svg></span>Игры</button>
+        <button data-filter="sheets"><span class="round rose"><svg><use href="#i-grid"/></svg></span>Пособия</button>
+      </div>
+      <div class="heading"><h2>Подборка дня</h2><a href="#library">Все материалы <svg><use href="#i-next"/></svg></a></div>
+      <div class="cards" id="daily"></div>
+      <div class="heading"><h2>Мини-курсы</h2><a href="#courses">Все курсы <svg><use href="#i-next"/></svg></a></div>
+      <div id="featured-course"></div>
+    </section>
+    <section id="library" class="screen" hidden aria-label="Библиотека">
+      <h2>Библиотека</h2>
+      <label class="search"><svg><use href="#i-search"/></svg><input id="search" type="search" placeholder="Поиск по материалам" aria-label="Поиск по материалам"></label>
+      <div class="filters" aria-label="Фильтры"><button data-filter="all">Все</button><button data-filter="parents">Родителям</button><button data-filter="specialists">Логопедам</button><button data-filter="games">Игры</button><button data-filter="sheets">Пособия</button></div>
+      <p class="muted" id="count" role="status"></p><div id="results" class="cards"></div>
+    </section>
+    <section id="courses" class="screen" hidden aria-label="Курсы"><h2>Курсы</h2><p class="intro">Короткие уроки для занятий дома и в кабинете. К пройденным шагам можно вернуться в любой момент.</p><div id="course-list"></div></section>
+    <section id="favorites" class="screen" hidden aria-label="Избранное"><h2>Избранное</h2><div class="empty" id="empty"><svg><use href="#i-heart"/></svg><h3>Сохраните первую игру</h3><p>Нажмите на сердечко на карточке. Здесь будут ваши материалы и курсы.</p><a class="primary" href="#library">В библиотеку</a></div><div id="saved" class="cards"></div></section>
+    <section id="profile" class="screen" hidden aria-label="Профиль"><h2>Профиль</h2><p class="intro">Материалы и курсы для занятий по развитию речи.</p><div id="stats"></div>
+      <a class="profile-link" href="#favorites">Избранное <svg><use href="#i-next"/></svg></a>
+      <a class="profile-link" href="#courses">Мои курсы <svg><use href="#i-next"/></svg></a>
+      <a class="profile-link" id="support" target="_blank" rel="noopener" href="https://t.me/pedagogikasupport_bot">Служба поддержки <svg><use href="#i-chat"/></svg></a>
+      <p class="muted" id="persistence">Прогресс и избранное сохраняются на этом устройстве.</p>
+    </section>
+  </main>
+  <nav aria-label="Разделы">
+    <a href="#favorites"><svg><use href="#i-heart"/></svg>Избранное</a>
+    <a href="#library"><svg><use href="#i-grid"/></svg>Библиотека</a>
+    <a href="#home"><svg><use href="#i-home"/></svg>Главная</a>
+    <a href="#courses"><svg><use href="#i-book"/></svg>Курсы</a>
+    <a href="#profile"><svg><use href="#i-user"/></svg>Профиль</a>
+  </nav>
+</div>
+<dialog id="detail" aria-labelledby="detail-title"><div class="detail-body"><div class="detail-top"><span id="kind"></span><button aria-label="Закрыть" id="close"><svg><use href="#i-close"/></svg></button></div><h2 id="detail-title"></h2><p id="summary"></p><div id="steps"></div><button id="complete" class="primary"></button><button id="save"></button></div></dialog>
+<output id="notice" role="status"></output>
+</body>
+</html>
